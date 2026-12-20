@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+venv/
+.venv/
+Offline-Build-Kit/pakete/
+Offline-Build-Kit/venv/
+Offline-Build-Kit/bauen/
+Offline-Build-Kit/ausgabe/
+*.nmea
+Offline-Build-Kit/requirements-all.txt

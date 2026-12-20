@@ -1,0 +1,10 @@
+# Zusätzlich zu ../requirements.txt: Werkzeuge zum Bauen der exe (Windows)
+pyinstaller>=6.10
+pyinstaller-hooks-contrib
+altgraph
+packaging
+setuptools
+# PyInstaller braucht diese beiden unter Windows - beim Herunterladen vom Mac/Linux aus
+# werden Umgebungsmarker nach dem Mac ausgewertet, deshalb hier ausdrücklich:
+pefile
+pywin32-ctypes

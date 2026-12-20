@@ -1,0 +1,6 @@
+-r requirements.txt
+pyinstaller>=6.10
+pyflakes
+# nur zum Neuerzeugen der Kartendaten bzw. des Icons (tools/):
+shapely>=2.0
+pillow

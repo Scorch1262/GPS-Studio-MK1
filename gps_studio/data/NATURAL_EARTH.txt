@@ -1,0 +1,5 @@
+Kartendaten: Natural Earth (https://www.naturalearthdata.com) - gemeinfrei (Public Domain).
+Verwendete Ebenen (1:10m): Land, Seen, Urban Areas (Staedte-Flaechen), Admin-0-Grenzen,
+Admin-1-Regionen, Fluesse, Populated Places, Laendernamen.
+Quelle: https://github.com/nvkelso/natural-earth-vector
+Aufbereitung: tools/build_mapdata.py (vereinfacht, quantisiert, als mapdata.npz abgelegt).
