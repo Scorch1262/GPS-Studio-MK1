@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.0.1
+* Offline-Build-Kit: numpy wird für Python 3.10 bis 3.13 geladen (vorher nur eine Version, Installation scheiterte z. B. unter Python 3.11).
+
 ## 1.0.0
 * Erste Version: lokales Windows-Programm (exe, keine Web-App) zur Analyse von GPS-Modulen im Stil von u-blox u-center.
 * NMEA-0183-Dekodierung (GGA, RMC, GSA, GSV inkl. Signal-ID, GLL, VTG, ZDA, GST, GNS, TXT, PUBX,00), Prüfsummen-Kontrolle,

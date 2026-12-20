@@ -37,6 +37,15 @@ echo "Lade Windows-Pakete für Python $PYVER (cp$TAG, win_amd64) nach $DEST/ ...
   --abi "cp$TAG" --abi abi3 --abi none \
   -r "$REQ_ALL"
 
+# numpy ist versionsabhängig: zusätzlich für die gängigen Python-Versionen laden,
+# damit das Kit auf Win10-Rechnern mit Python 3.10 bis 3.13 funktioniert.
+for v in 3.10 3.11 3.12 3.13; do
+  t="${v/./}"
+  "$PY" -m pip download --dest "$DEST" --only-binary=:all: --no-deps --platform win_amd64 \
+    --python-version "$v" --implementation cp --abi "cp$t" "numpy>=1.26" >/dev/null 2>&1 \
+    && echo "numpy für Python $v geladen" || echo "numpy für Python $v: nicht verfügbar (übersprungen)"
+done
+
 # Vollständigkeit prüfen: alle Hauptpakete müssen als Datei vorhanden sein
 missing=0
 for pkg in pyside6 shiboken6 pyserial numpy pyinstaller pefile pywin32_ctypes altgraph; do

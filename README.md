@@ -6,7 +6,7 @@ und orientiert sich funktional an **u-blox u-center**. Optik wie die eigenen Das
 
 ![Übersicht](assets/screenshot.png)
 
-**Version 1.0.0** · Windows 10/11 · eine einzelne exe, Einstellungen unter `%APPDATA%\GPS-Studio-MK1`
+**Version 1.0.1** · Windows 10/11 · eine einzelne exe, Einstellungen unter `%APPDATA%\GPS-Studio-MK1`
 
 ## Funktionen
 

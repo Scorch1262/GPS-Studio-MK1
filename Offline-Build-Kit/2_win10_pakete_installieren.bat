@@ -56,8 +56,9 @@ echo Installiere Pakete ^(offline^) ...
 "venv\Scripts\python.exe" -m pip install --no-index --find-links "pakete" -r requirements-all.txt
 if errorlevel 1 (
   echo.
-  echo FEHLER: Installation fehlgeschlagen. Passt die Python-Version ^(%PYV%^) zu der in Schritt 1 gewaehlten?
-  echo Beim Mac-Skript kann die Version angegeben werden, z. B.: ./1_mac_pakete_herunterladen.sh 3.12
+  echo FEHLER: Installation fehlgeschlagen. Python-Version hier: %PYV%.
+  echo Das Kit enthaelt numpy fuer Python 3.10 bis 3.13. Bei anderen Versionen oder altem Kit
+  echo Schritt 1 neu ausfuehren: ./1_mac_pakete_herunterladen.sh 3.11
   pause
   exit /b 1
 )
